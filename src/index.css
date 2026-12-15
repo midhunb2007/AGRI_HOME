@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", "Noto Serif Malayalam", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "DM Sans", "Noto Sans Malayalam", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", "Noto Sans Malayalam", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-canvas: #F9F7F2;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F2EFE7;
+  --color-ink: #1B1E1B;
+  --color-ink-secondary: #4D534D;
+  --color-ink-muted: #70766F;
+  --color-hairline: #E5E0D5;
+  --color-forest: #1B4332;
+  --color-forest-hover: #133124;
+  --color-harvest: #9A4A12;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

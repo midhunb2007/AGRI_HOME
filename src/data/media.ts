@@ -1,0 +1,20 @@
+export const MEDIA_ASSETS = {
+  hero: '/src/assets/images/hero_botanical_almanac_1797146465870.jpg',
+  medicinal: '/src/assets/images/category_medicinal_1797146465624.jpg',
+  fruits: '/src/assets/images/category_fruits_1797146465945.jpg',
+  flowers: '/src/assets/images/category_flowers_1797146465928.jpg',
+  vegetables: '/src/assets/images/category_vegetables_1797146465584.jpg',
+  fertilizersHero: '/src/assets/images/fertilizer_soil_craft_1797146466776.jpg',
+  soil: '/src/assets/images/soil_profile_horizon_1797146628957.jpg',
+  climate: '/src/assets/images/climate_sun_rain_field_1797146628521.jpg',
+  seeds: '/src/assets/images/edible_seeds_collection_1797146630110.jpg',
+  pumpkin: '/src/assets/images/pumpkin_crop_specimen_1797146629839.jpg',
+  organicFertilizer: '/src/assets/images/organic_fertilizer_plate_1797146629739.jpg',
+  inorganicFertilizer: '/src/assets/images/inorganic_fertilizer_plate_1797146632187.jpg',
+  pestControlHero: '/src/assets/images/pest_control_hero_1797259028131.jpg',
+  diseasePowderyMildew: '/src/assets/images/disease_powdery_mildew_1797259029272.jpg',
+  pestBeetleDamage: '/src/assets/images/pest_beetle_damage_1797259029688.jpg',
+  fruitRotAnthracnose: '/src/assets/images/fruit_rot_anthracnose_1797259030017.jpg',
+  fruitBorerWeevil: '/src/assets/images/fruit_borer_weevil_1797259032005.jpg',
+} as const;
+

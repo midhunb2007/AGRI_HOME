@@ -1,0 +1,8 @@
+{
+  "name": "AGRI_HOME",
+  "description": "An agricultural and botanical field almanac featuring medicinal plants, fruits, flowers, and vegetables with soil, climate, planting seasons, 100g crop and edible seed nutrition, and organic and inorganic fertilizer guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
